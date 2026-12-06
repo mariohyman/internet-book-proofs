@@ -1,7 +1,8 @@
 # Internet Book proofs
 
-Every day at 07:00 America/Chicago, Internet Book asks Google a fixed panel of questions
-and stores each response exactly as received. This repository proves when each day's
+Every day at about 07:00 America/Chicago, Internet Book asks Google a fixed panel of
+questions and stores each response exactly as received. The actual capture time is
+recorded in each day's run log. This repository proves when each day's
 capture existed and that it hasn't changed since. It holds no captured content.
 
 `runs/<date>/` holds, for each day:
